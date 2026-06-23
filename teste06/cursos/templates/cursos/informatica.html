@@ -1,0 +1,63 @@
+{% extends "cursos/base.html" %}
+{% load static %}
+
+{% block title %}Informática{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'cursos/css/curso.css' %}">
+<link rel="stylesheet" href="{% static 'cursos/css/quiz.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<section class="pagina-curso">
+
+    <img src="{% static 'cursos/imagens/informatica.jpg' %}" alt="Informática">
+
+    <div>
+
+        <h1>Curso de Informática</h1>
+
+        <p>
+            O curso de Informática ensina programação,
+            banco de dados, desenvolvimento web,
+            redes e lógica computacional.
+        </p>
+
+    </div>
+
+</section>
+
+<section class="o-que-aprende">
+
+    <div class="texto-curso">
+
+        <h2>O que se desenvolve em Informática?</h2>
+
+        <p>
+            {# TODO: completar com o conteúdo definitivo sobre o que se aprende em Informática #}
+            Texto a ser definido.
+        </p>
+
+    </div>
+
+</section>
+
+<section class="areas-atuacao">
+
+    <div class="texto-curso">
+
+        <h2>Áreas para atuar depois de Informática</h2>
+
+        <p>
+            {# TODO: completar com a lista definitiva de áreas de atuação em Informática #}
+            Texto a ser definido.
+        </p>
+
+    </div>
+
+</section>
+
+{% include "cursos/components/quiz.html" with quiz_curso="informatica" %}
+
+{% endblock %}
