@@ -1,0 +1,107 @@
+{% extends "cursos/base.html" %}
+{% load static %}
+
+{% block title %}Informática{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'cursos/css/curso.css' %}">
+<link rel="stylesheet" href="{% static 'cursos/css/quiz.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<section class="pagina-curso">
+
+    <img src="{% static 'cursos/imagens/informatica.jpg' %}" alt="Informática">
+
+    <div>
+
+        <h1>Curso de Informática</h1>
+
+        <p>
+            O curso técnico em Informática prepara você para criar
+            sistemas, sites e aplicativos, além de desenvolver
+            lógica de programação, trabalhar com banco de dados e
+            redes de computadores. Uma formação completa para quem
+            quer entrar no mercado de tecnologia já no ensino médio.
+        </p>
+
+    </div>
+
+</section>
+
+<section class="o-que-aprende">
+
+    <div class="texto-curso">
+
+        <h2>O que se desenvolve em Informática?</h2>
+
+        <p>
+            O curso técnico em Informática forma profissionais capazes de
+            criar, manter e melhorar sistemas e tecnologias usadas no
+            dia a dia. Ao longo da formação, você aprende lógica de
+            programação, algoritmos, estrutura de dados, linguagens como
+            Python, Java e JavaScript, banco de dados, redes de
+            computadores, desenvolvimento web e princípios de segurança
+            da informação.
+        </p>
+
+        <p>
+            Mas o curso vai além do conteúdo técnico. Você desenvolve
+            raciocínio lógico, capacidade de análise e resolução de
+            problemas, pensamento crítico para identificar a causa de
+            um erro ou falha, e organização para planejar projetos do
+            início ao fim. São habilidades que você leva para qualquer
+            área da vida, não só para a programação.
+        </p>
+
+        <p>
+            O trabalho em equipe também é parte essencial da formação:
+            muitos projetos são desenvolvidos em grupo, simulando como
+            funciona o dia a dia em uma empresa de tecnologia, com
+            divisão de tarefas, comunicação e colaboração.
+        </p>
+    
+
+    </div>
+
+</section>
+
+<section class="areas-atuacao">
+
+    <div class="texto-curso">
+
+        <h2>Áreas para atuar depois de Informática</h2>
+
+        <p>
+            Quem se forma em Informática pode atuar em diversas frentes
+            do mercado de tecnologia, entre elas: desenvolvimento de
+            software e aplicativos, desenvolvimento web (front-end e
+            back-end), administração de banco de dados, infraestrutura
+            e redes de computadores, suporte técnico, segurança da
+            informação, e até áreas emergentes como ciência de dados e
+            inteligência artificial.
+        </p>
+
+        <p>
+            Entre as possíveis profissões estão: programador(a),
+            desenvolvedor(a) de software, analista de sistemas,
+            administrador(a) de banco de dados, técnico(a) em redes,
+            analista de segurança da informação, web designer e
+            analista de suporte técnico.
+        </p>
+
+        <p>
+            A área de tecnologia está entre as que mais crescem no
+            mercado de trabalho, com oportunidades em empresas de todos
+            os tamanhos e setores, já que praticamente todo negócio hoje
+            depende de sistemas e tecnologia para funcionar.
+        </p>
+
+    </div>
+
+</section>
+
+{% include "cursos/components/quiz.html" with quiz_curso="informatica" %}
+
+{% endblock %}
