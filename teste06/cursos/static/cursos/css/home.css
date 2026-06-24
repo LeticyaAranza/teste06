@@ -1,0 +1,84 @@
+.imagem-principal {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 0 40px;
+}
+
+.imagem-principal img {
+    width: 100%;
+    max-width: 1200px;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.sobre,
+.agrega,
+.mostra-cursos {
+    padding: 60px 10%;
+}
+
+.texto-sobre,
+.texto-agrega,
+.texto-mostra {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.texto-sobre h2,
+.texto-agrega h2,
+.texto-mostra h2 {
+    color: #003366;
+    margin-bottom: 20px;
+    font-size: 36px;
+}
+
+.texto-sobre p,
+.texto-agrega p,
+.texto-mostra p {
+    margin-bottom: 20px;
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+.video-section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.video-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.video-container video {
+    width: 80%;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 768px) {
+
+    .imagem-principal {
+        padding: 0 15px;
+    }
+
+    .texto-sobre h2,
+    .texto-agrega h2,
+    .texto-mostra h2 {
+        font-size: 28px;
+    }
+
+    .texto-sobre p,
+    .texto-agrega p,
+    .texto-mostra p {
+        font-size: 18px;
+    }
+
+    .video-container video {
+        width: 100%;
+    }
+
+}
